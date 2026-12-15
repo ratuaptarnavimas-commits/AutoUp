@@ -86,6 +86,7 @@ export default function TireDisposalPage() {
         <title>Naudotų padangų priėmimas | AutoUP</title>
         <meta name="description" content="Naudotų padangų priėmimas AutoUP. Inter Cars ir AD Baltic įsigytas padangas priimame nemokamai, kitur įsigytas – 3 € už vienetą." />
         <link rel="canonical" href="https://autoup.lt/padangu-priemimas" />
+        <meta name="robots" content="noindex, follow" />
       </Helmet>
 
       <main className="min-h-screen px-4 py-10 text-white sm:px-6 lg:px-8">
