@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet";
 import {
   findVehicleByRegistrationNumber,
   findVehicleByVin,
@@ -113,6 +114,9 @@ export default function VehicleHistoryPage() {
 
   return (
     <main className="min-h-screen bg-transparent px-4 py-12 text-white sm:px-6 lg:px-8">
+      <Helmet>
+    <meta name="robots" content="noindex, follow" />
+</Helmet>
       <div className="mx-auto max-w-6xl">
         <header className="mb-8 text-center">
           <h1 className="text-3xl font-black uppercase tracking-tight text-amber-400 sm:text-4xl lg:text-5xl">
